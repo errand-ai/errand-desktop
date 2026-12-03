@@ -39,7 +39,7 @@ jobs:
     # Draft PRs run nothing; jobs that need this one skip too. Pushes always run.
     if: github.event_name != 'pull_request' || !github.event.pull_request.draft
     name: Build & Test (Sequoia)
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v7
 
